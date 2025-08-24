@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanen Patricia Angelica - Creative Portfolio 2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #090431;
+            --secondary-color: #dbb10c;
+            --accent-color: #345b87;
+            --accent-red: #c41e3a;
+            --text-light: #ffffff;
+            --text-dark: #0a2540;
+            --bg-light: #ffffff;
+            --bg-section: #fafbf8;
+            --border-light: #e2e8f0;
+        }
+body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background: var(--bg-light);
+}
+        /* Navigation */
+        /* Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 3px rgba(10, 37, 64, 0.1);
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+/* Hamburger - WAJIB ADA */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 8px;
+    background: rgba(9, 4, 49, 0.1);
+    border-radius: 4px;
+    z-index: 1001;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--primary-color);
+    display: block;
+    margin: 3px 0;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+/* Animasi X */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6rem 2rem 4rem;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            animation: float 30s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateX(0) translateY(0); }
+            100% { transform: translateX(-50%) translateY(-50%); }
+        }
+
+        .hero-content {
+            text-align: center;
+            color: white;
+            z-index: 1;
+            position: relative;
+            max-width: 800px;
+        }
+
+        .profile-image {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            margin: 0 auto 2rem;
+            background: rgb(249, 249, 248);
+            padding: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            animation: fadeInUp 1s ease;
+            overflow: hidden;
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            animation: fadeInUp 1s ease 0.2s backwards;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: lowercase;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+
+      .hero .description {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+    opacity: 0.9;
+    line-height: 1.8;
+    animation: fadeInUp 1s ease 0.4s backwards;
+    font-weight: 400;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            animation: fadeInUp 1s ease 0.5s backwards;
+        }
+
+        .cta-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: white;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Projects Section */
+        .projects {
+            padding: 5rem 2rem;
+            background: var(--bg-light);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 20px rgba(10, 37, 64, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(10, 37, 64, 0.15);
+        }
+
+        .project-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+            gap: 1rem;
+        }
+
+        .project-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            opacity: 0.3;
+        }
+
+        .project-title {
+            flex: 1;
+        }
+
+        .project-title h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .project-subtitle {
+            color: #666;
+            font-style: italic;
+        }
+
+        .project-metrics {
+            display: flex;
+            gap: 2rem;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background: var(--bg-section);
+            border-radius: 10px;
+        }
+
+        .metric {
+            text-align: center;
+        }
+
+        .metric-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .metric-label {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .project-description {
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--bg-section);
+            border-radius: 20px;
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .project-link:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* Experience Timeline */
+        .experience {
+            padding: 5rem 2rem;
+            background: var(--bg-section);
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--border-light);
+        }
+
+        .timeline-item {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(10, 37, 64, 0.1);
+            width: calc(50% - 30px);
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: auto;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: auto;
+        }
+
+        .achievement-badge {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background: var(--accent-color);
+            color: white;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            margin: 0.3rem 0.3rem 0.3rem 0;
+        }
+
+        .achievement-badge.gold {
+            background: #FFD700;
+            color: var(--primary-color);
+        }
+
+        /* Skills Section */
+        .skills {
+            padding: 5rem 2rem;
+            background: white;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .skill-card {
+            background: var(--bg-section);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-light);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(10, 37, 64, 0.15);
+            background: white;
+        }
+
+        .skill-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .skill-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Writing Examples */
+     /* Writing Examples - Layout 2x2 */
+.writing-examples {
+    padding: 5rem 2rem;
+    background: var(--bg-section);
+}
+
+.examples-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Paksa 2 kolom */
+    gap: 2rem;
+    margin-top: 3rem;
+    max-width: 900px; /* Batasi lebar maksimal */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.example-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(10, 37, 64, 0.1);
+    transition: all 0.3s ease;
+}
+
+.example-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(10, 37, 64, 0.2);
+}
+
+.example-header {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+.example-content {
+    padding: 1.5rem;
+}
+
+.example-excerpt {
+    color: #666;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Responsive untuk mobile */
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 0.5rem;
+    z-index: 1001;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: var(--primary-color);
+    margin: 3px 0;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(45deg) translate(-5px, -6px);
+}
+        /* Contact Section */
+        .contact {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact-tagline {
+            font-size: 1.3rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+
+        .contact-icons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .contact-icon:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* PDF Modal */
+        .pdf-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 37, 64, 0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .pdf-modal-content {
+            width: 90%;
+            height: 90%;
+            background: white;
+            border-radius: 10px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pdf-header {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .close-modal {
+            font-size: 2rem;
+            cursor: pointer;
+            color: white;
+            background: none;
+            border: none;
+        }
+
+        .pdf-viewer {
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .pdf-viewer iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        footer {
+            padding: 2rem;
+            text-align: center;
+            background: var(--primary-color);
+            color: white;
+        }
+
+        /* Responsive */
+       /* Responsive - YANG PENTING */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex !important; /* Paksa muncul */
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+        transition: right 0.4s ease;
+        z-index: 999;
+    }
+
+    .nav-links.show {
+        right: 0;
+    }
+
+    .nav-links a {
+        font-size: 1.5rem;
+        padding: 1rem 2rem;
+        text-align: center;
+        border-bottom: 2px solid var(--border-light);
+        width: 200px;
+    }
+
+    /* Yang lain tetap sama */
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .profile-image {
+        width: 140px;
+        height: 140px;
+    }
+
+    .timeline::before {
+        left: 30px;
+    }
+
+    .timeline-content {
+        width: calc(100% - 60px);
+        margin-left: 60px !important;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+  .project-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+    text-align: center;
+}
+
+.metric {
+    padding: 0.5rem;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+}
+
+.metric-value {
+    font-size: 1.2rem;
+}
+
+.metric-label {
+    font-size: 0.8rem;
+}
+    .examples-grid {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+    <div class="nav-container">
+        <div class="logo">Writing Portfolio</div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#writing">Writing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-image">
+                <img src="fotoprofil.png" alt="Profile Picture" />
+            </div>
+            <h1>Shanen Patricia Angelica</h1>
+            <p class="subtitle">a Storycrafter</p>
+            <p class="description">
+                Hi! I'm Shanen Patricia Angelica, a creative storyteller passionate about digital engagement and strategy. 
+                With expertise in scriptwriting and content writing, I craft compelling narratives that captivate audiences 
+                and spark meaningful connections.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="cta-button">View My Work</a>
+                <a href="#contact" class="cta-button secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <!-- Project 1: Northive JKT -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-number">#1</span>
+                    <div class="project-title">
+                        <h3>Northive JKT</h3>
+                        <p class="project-subtitle">AI-Focused Media Community</p>
+                    </div>
+                </div>
+                <div class="project-metrics northive-metrics">
+                <div class="metric">
+                <div class="metric-value">391</div>
+                  <div class="metric-label">Followers</div>
+                 </div>
+                <div class="metric">
+              <div class="metric-value">16.1rb</div>
+              <div class="metric-label">Views</div>
+            </div>
+            <div class="metric duration-metric">
+              <div class="metric-value">1.30min</div>
+          <div class="metric-label">Script Duration</div>
+    </div>
+          <div class="metric periode-metric">
+              <div class="metric-value"> <1 Month </div>
+             <div class="metric-label">Period</div>
+         </div>
+</div>
+                <p class="project-description">
+                    Developed Northive JKT from the ground up as an AI-focused media community dedicated to delivering educational content about artificial 
+                    intelligence developments, controversies, and industry insights. As the founding content developer, I established the research methodology 
+                    and content framework that drives our video production. My responsibilities encompassed comprehensive source research, fact-checking, and 
+                    transforming complex AI topics into accessible 1.30-minute scripts tailored for young adult audiences.
+                </p>
+                <div class="project-links">
+                    <a href="https://www.tiktok.com/@northivejkt" class="project-link" target="_blank">
+                    <img src="logotiktok.png" alt="Email" style="width: 24px; height: 24px;"> @northivejkt
+    </a>
+                    </a>
+                    <a href="#" class="project-link" onclick="openPdfModal('northive-samples.pdf', 'Northive JKT Writing Samples')">
+                        View Writing Samples
+                    </a>
+                </div>
+            </div>
+
+             <!-- Project 2: Erni Kriminologi -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-number">#2</span>
+                    <div class="project-title">
+                        <h3>Erni Kriminologi</h3>
+                        <p class="project-subtitle">Educational Criminology Content</p>
+                    </div>
+                </div>
+                <div class="project-metrics">
+                    <div class="metric">
+                        <div class="metric-value">12,000+</div>
+                        <div class="metric-label">Total Followers</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">8,000+</div>
+                        <div class="metric-label">TikTok</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">3,000+</div>
+                        <div class="metric-label">Instagram</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">5 months</div>
+                        <div class="metric-label">Achievement Period</div>
+                    </div>
+                </div>
+                <p class="project-description">
+                    As a Scriptwriter, I specialize in research and crafting engaging scripts with strong hooks for educational content. 
+                    My collaboration with Dr. Erni Rahmawati on "Erni.Kriminologi" demonstrates my ability to transform complex criminology 
+                    research into compelling, time-conscious narratives. Within 5 months, my research-backed scripts with strategic hooks 
+                    helped achieve 12,000+ followers with multiple posts reaching FYP. This success showcases my core expertise: meticulous 
+                    case research, compelling hook creation, and duration management for maximum engagement and educational impact.
+                </p>
+                <div class="project-links">
+                    <a href="https://www.tiktok.com/@erni.kriminologi" class="project-link" target="_blank">
+                         <img src="logotiktok.png" alt="Email" style="width: 24px; height: 24px;"> @erni.kriminologi
+                    </a>
+                    <a href="https://www.instagram.com/erni_kriminologi" class="project-link" target="_blank">
+                     <img src="instagram3.png" alt="Email" style="width: 24px; height: 24px;"> @erni_kriminologi
+    </a>
+                    </a>
+                    <a href="#" class="project-link" onclick="openPdfModal('erni-samples.pdf', 'Erni Kriminologi Writing Samples')">
+                        View Writing Samples
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3: Hawr.Girl -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-number">#3</span>
+                    <div class="project-title">
+                        <h3>Hawr.Girl</h3>
+                        <p class="project-subtitle">Home For All Women Gamer</p>
+                    </div>
+                </div>
+                <p class="project-description">
+                    As a Scriptwriter, I specialize in crafting authentic narratives through thorough research and compelling character development. 
+                    My project "Hawr.Girl," a gaming media exploring female gaming culture, demonstrates my ability to identify underrepresented stories 
+                    and translate them into engaging scripts. My writing process combines rigorous trend research with distinctive dialogue creation. 
+                    I excel at developing character voices that are conversational yet purposeful, ensuring scripts resonate with target audiences while 
+                    maintaining broad appeal.
+                </p>
+                <div class="project-links">
+                     <a href= "https://www.tiktok.com/@hawr.girl?_t=ZS-8z7ayca7d8q&_r=1" class="project-link" target="_blank">
+                     <img src="logotiktok.png" alt="Email" style="width: 24px; height: 24px;"> @hawr.girl
+                    </a>
+                    <a href="https://www.instagram.com/hawr.girl" class="project-link" target="_blank">
+                    <img src="instagram3.png" alt="Email" style="width: 24px; height: 24px;"> @hawr.girl
+    </a>
+                    </a>
+                    <a href="#" class="project-link" onclick="openPdfModal('hawrgirl-samples.pdf', 'Hawr.Girl Writing Samples')">
+                        View Writing Samples
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 4: Novel Writing -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-number">#4</span>
+                    <div class="project-title">
+                        <h3>Novel Writing</h3>
+                        <p class="project-subtitle">Award-Winning Literary Fiction</p>
+                    </div>
+                </div>
+                <p class="project-description">
+                    Shan Patricia is an award-winning novelist with 2+ years experience, combining investigative journalism skills with literary fiction. 
+                    Winner of #KompetisiMenulis500Juta and Mizan Writing Bootcamp alumna, her novel titled "Salon Jiwa" attracted Falcon Pictures for 
+                    adaptation rights. She specializes in research-driven historical fiction, transforming complex social issues into compelling narratives. 
+                    Her novels "Kisah Dalam Remboelan" and "Salon Jiwa" showcase her expertise in character-driven storytelling with authentic dialogue 
+                    and emotional depth, demonstrating her ability to create commercially viable literary fiction with meaningful social impact.
+                </p>
+                <div class="project-links">
+                    <a href="https://www.instagram.com/reel/DC1RLZ_SpEr/?utm_source=ig_web_copy_link&igsh=MTlnNTA1cHgxMnZjYw==" class="project-link" target="_blank">
+                    <img src="buku.png" alt="Email" style="width: 24px; height: 24px;"> Salon Jiwa (2024)
+    </a>
+                    </a>
+                    <a href="https://www.instagram.com/p/C3SY1nTx8SR/?img_index=4" class="project-link" target="_blank">
+                    <img src="buku.png" alt="Email" style="width: 24px; height: 24px;"> Kisah Dalam Remboelan (2024)
+    </a>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 5: SCENE Masterclass -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-number">#5</span>
+                    <div class="project-title">
+                        <h3>MEDIA - SCENE 2024 (Kemenparekraf RI - Wahana Edukasi)
+
+</h3>
+                        <p class="project-subtitle">Professional Scriptwriting Development</p>
+                    </div>
+                </div>
+                <p class="project-description">
+                    Shan Patricia is a Story Architect with 2+ years of experience, transitioning from investigative journalism to award-winning scriptwriting. 
+                    Selected as Top 50 for Indonesia's SCENE Masterclass with major OTT platforms including Vidio and Vision Plus, she demonstrates proven 
+                    expertise in professional scriptwriting development. She blends journalistic research with emotional storytelling, creating multi-platform 
+                    narratives—from historical dramas to youth-focused content. Her core strengths include: authentic character development, rigorous research 
+                    methodology, and adaptable storytelling suited for emotionally resonant, commercially viable content across different platforms and demographics.
+                </p>
+                <div class="project-links">
+                    <a href="https://www.instagram.com/p/C_4X_vVSDJY/?igsh=Z2ppamZybWw1M2F5" class="project-link" target="_blank">
+                        Top 50 Candidate
+                    </a> 
+                     <a href="https://www.canva.com/design/DAGP_5vIedA/mWxNd_17VXGwpj43yvC4jA/view?utm_content=DAGP_5vIedA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6fb0989f7c" class="project-link" target="_blank">
+                        Final Dossier
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Creative Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2022</h3>
+                        <div>
+                            <span class="achievement-badge">🏆 Achievement</span>
+                            <p>Ranked Top 20 in Mizan Writing Bootcamp</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2023</h3>
+                        <div style="margin-bottom: 1rem;">
+                            <span class="achievement-badge gold">🥇 Winner</span>
+                            <p>#KompetisiMenulis500Juta Falcon x Kwikku</p>
+                        </div>
+                        <div>
+                            <span class="achievement-badge">💰 Purchased</span>
+                            <p>Story idea purchased by Falcon Pictures</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2024</h3>
+                        <div style="margin-bottom: 1rem;">
+                            <span class="achievement-badge">🎬 Top 50</span>
+                            <p>Scenario Writing Masterclass SCENE 2024 (Kemenparekraf RI - Wahana Edukasi)</p>
+                        </div>
+                        <div>
+                            <span class="achievement-badge">📚 Published</span>
+                            <p>Debut novel "Salon Jiwa" by Falcon Publishing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2025</h3>
+                        <div>
+                            <span class="achievement-badge">✍️ Ongoing</span>
+                            <p>Scriptwriter for Erni Kriminologi, Hawr Girl & Northive (Jan - June 2025)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Storytelling & Writing</h3>
+                    <p>Novels, scripts, articles, copywriting</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Research & Analysis</h3>
+                    <p>In-depth case research, fact-checking, trend analysis</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Social Media Strategy</h3>
+                    <p>Content planning, engagement optimization, viral hooks</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Content Creation</h3>
+                    <p>TikTok, Instagram, YouTube scripting</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Design & Editing</h3>
+                    <p>Canva, Photoshop & DaVinci Resolve</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Brand Development</h3>
+                    <p>Personal branding, audience research & analytics</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Character Development</h3>
+                    <p>Authentic dialogue, emotional depth, character arcs</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Languages</h3>
+                    <p>Indonesian (Native), English (Fluent)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hook Examples Section -->
+<section id="writing" class="writing-examples">
+    <div class="container">
+        <h2 class="section-title">Hook Examples</h2>
+        <div class="examples-grid">
+            <div class="example-card">
+                <div class="example-header">
+                    <h3>AI Hook Sample</h3>
+                </div>
+                <div class="example-content">
+                    <p class="example-excerpt">
+                        "PERCAYA GAK KALAU SEMUA CURHATAN KALIAN KE cHAT GPT BISA BOCOR KE ORANG RANDOM? GUE GAK BERCANDA, INI BENERAN KEJADIAN!"
+                    </p>
+                     <div style="margin-top: 1rem;">
+                        <a href="https://www.tiktok.com/@northivejkt/video/7538753330705747207" class="project-link" target="_blank">
+                            <img src="logotiktok.png" alt="TikTok" style="width: 24px; height: 24px;"> @northivejkt
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="example-card">
+                <div class="example-header">
+                    <h3>Gaming Hook Sample</h3>
+                </div>
+                <div class="example-content">
+                    <p class="example-excerpt">
+                        "MENURUTKU GAME ADALAH MEDIA TERBAIK UNTUK BAHAS TEMA BERAT KAYAK DEPRESI DAN TRAUMA. DAN INI UDAH DIBUKTIIN SAMA GAME OMORI."
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://www.tiktok.com/@hawr.girl/video/7477447248368913682?_r=1&_t=ZS-8z7ayca7d8q" class="project-link" target="_blank">
+                            <img src="logotiktok.png" alt="TikTok" style="width: 24px; height: 24px;"> @hawr.girl
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="example-card">
+                <div class="example-header">
+                    <h3>Criminology Hook Sample</h3>
+                </div>
+                <div class="example-content">
+                    <p class="example-excerpt">
+                        "MONEY LAUNDRY - COBA BAYANGIN KALIAN ITU KORUPTOR YANG PUNYA TRILIUNAN DUIT HARAM TERUS PENGEN UBAH DUIT ITU TERESAN HALAL..."
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://www.tiktok.com/@erni.kriminologi/video/7467922247345376530" class="project-link" target="_blank">
+                            <img src="logotiktok.png" alt="TikTok" style="width: 24px; height: 24px;"> @erni.kriminologi
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="example-card">
+                <div class="example-header">
+                    <h3>Article Writing</h3>
+                </div>
+                <div class="example-content">
+                    <p class="example-excerpt">
+                        "Tiap Anggota BTS Mendadak Bakal Dapat Rp113 Miliar, Uangnya Dihabiskan untuk Ini"
+                    </p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://redaksi.sindonews.com/blog/1026/shanen-patricia-angelica" class="project-link" target="_blank">
+                            <img src="browser.png" alt="Website" style="width: 24px; height: 24px;"> Shan's Writing in Gensindo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Thank You!</h2>
+            <p class="contact-tagline">
+                Can't wait to work with you!
+            </p>
+            <p style="margin-bottom: 2rem;">
+                Let's create stories together!
+            </p>
+           <div class="contact-icons">
+    <a href="mailto:shanenpatricia@gmail.com" class="contact-icon" title="Email">
+        <img src="ikonemail.png" alt="Email" style="width: 24px; height: 24px;">
+    </a>
+    <a href="https://wa.me/6285779966436" class="contact-icon" title="WhatsApp">
+        <img src="ikonwa.png" alt="WhatsApp" style="width: 24px; height: 24px;">
+    </a>
+    <a href="https://www.linkedin.com/in/shanenpatricia97/" class="contact-icon" title="LinkedIn">
+        <img src="linkedin.png" alt="LinkedIn" style="width: 24px; height: 24px;">
+    </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Shanen Patricia Angelica - Writing Portfolio. All rights reserved.</p>
+    </footer>
+
+    <!-- PDF Modal -->
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <div class="pdf-header">
+                <h3 id="pdfTitle">PDF Viewer</h3>
+                <button class="close-modal" onclick="closePdfModal()">&times;</button>
+            </div>
+            <div class="pdf-viewer">
+                <iframe id="pdfFrame" src=""></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script>
+// Simple Hamburger Menu
+        function toggleMenu() {
+            console.log("Menu diklik!"); // Debug log
+            
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (hamburger && navLinks) {
+                hamburger.classList.toggle('active');
+                navLinks.classList.toggle('show');
+                console.log("Menu toggled"); // Debug log
+            } else {
+                console.log("Element tidak ditemukan!"); // Error log
+            }
+        }
+
+    function closeMenu() {
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        if (hamburger && navLinks) {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('show');
+        }
+    }
+
+    // Auto close saat klik link
+    document.addEventListener('DOMContentLoaded', function() {
+        const menuLinks = document.querySelectorAll('.nav-links a');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+        
+        console.log("Hamburger script loaded!"); // Debug log
+    });
+
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Scroll effect for navigation
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 100) {
+            nav.style.boxShadow = '0 5px 20px rgba(10, 37, 64, 0.15)';
+        } else {
+            nav.style.boxShadow = '0 1px 3px rgba(10, 37, 64, 0.1)';
+        }
+    });
+        // PDF Modal Functions
+        
+        // PDF Modal Functions
+        function openPdfModal(pdfUrl, title) {
+        const modal = document.getElementById('pdfModal');
+        const pdfFrame = document.getElementById('pdfFrame');
+        const pdfTitle = document.getElementById('pdfTitle');
+        
+        // Use PDF.js viewer
+        pdfFrame.src = `https://mozilla.github.io/pdf.js/web/viewer.html?file=${encodeURIComponent(window.location.origin + '/' + pdfUrl)}`;
+        pdfTitle.textContent = title;
+        modal.style.display = 'flex';
+    }
+
+    function closePdfModal() {
+        const modal = document.getElementById('pdfModal');
+        const pdfFrame = document.getElementById('pdfFrame');
+                
+        modal.style.display = 'none';
+        pdfFrame.src = '';
+    }
+
+            // Close modal on outside click
+    window.onclick = function(event) {
+        const modal = document.getElementById('pdfModal');
+        if (event.target == modal) {
+            closePdfModal();
+        }
+    }
+
+            // Close modal with Escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closePdfModal();
+        }
+    });
+
+            // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+         anchor.addEventListener('click', function (e) {
+         e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+            // Scroll effect for navigation
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 100) {
+            nav.style.boxShadow = '0 5px 20px rgba(10, 37, 64, 0.15)';
+        } else {
+            nav.style.boxShadow = '0 1px 3px rgba(10, 37, 64, 0.1)';
+        }
+    });
+
+            // Initialize page
+     window.addEventListener('DOMContentLoaded', function() {
+        console.log('Portfolio loaded successfully!');
+    });
+    </script>
+</body>
+</html>
