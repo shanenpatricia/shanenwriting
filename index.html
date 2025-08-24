@@ -798,8 +798,9 @@ nav {
                    <a href="https://www.tiktok.com/@northivejkt" class="project-link" target="_blank">
     <img src="logotiktok.png" alt="TikTok" style="width: 24px; height: 24px;"> @northivejkt
 </a>
-                    <a href="#" class="project-link" onclick="openPdfModal('northive-samples.pdf', 'Northive JKT Writing Samples')">
+                   <a href="northive-samples.pdf" class="project-link" target="_blank">
                         View Writing Samples
+</a>
                     </a>
                 </div>
             </div>
@@ -845,9 +846,9 @@ nav {
                      <img src="instagram3.png" alt="Email" style="width: 24px; height: 24px;"> @erni_kriminologi
     </a>
                     </a>
-                    <a href="#" class="project-link" onclick="openPdfModal('erni-samples.pdf', 'Erni Kriminologi Writing Samples')">
-                        View Writing Samples
-                    </a>
+                    <a href="erni-samples.pdf" class="project-link" target="_blank">
+                    View Writing Samples
+</a>
                 </div>
             </div>
 
@@ -875,9 +876,9 @@ nav {
                     <img src="instagram3.png" alt="Email" style="width: 24px; height: 24px;"> @hawr.girl
     </a>
                     </a>
-                    <a href="#" class="project-link" onclick="openPdfModal('hawrgirl-samples.pdf', 'Hawr.Girl Writing Samples')">
-                        View Writing Samples
-                    </a>
+                   <a href="hawrgirl-samples.pdf" class="project-link" target="_blank">
+                    View Writing Samples
+</a>
                 </div>
             </div>
 
@@ -1136,19 +1137,6 @@ nav {
         <p>&copy; 2025 Shanen Patricia Angelica - Writing Portfolio. All rights reserved.</p>
     </footer>
 
-    <!-- PDF Modal -->
-    <div id="pdfModal" class="pdf-modal">
-        <div class="pdf-modal-content">
-            <div class="pdf-header">
-                <h3 id="pdfTitle">PDF Viewer</h3>
-                <button class="close-modal" onclick="closePdfModal()">&times;</button>
-            </div>
-            <div class="pdf-viewer">
-                <iframe id="pdfFrame" src=""></iframe>
-            </div>
-        </div>
-    </div>
-
     <script>
 // Simple Hamburger Menu
         function toggleMenu() {
@@ -1209,27 +1197,6 @@ nav {
             nav.style.boxShadow = '0 1px 3px rgba(10, 37, 64, 0.1)';
         }
     });
-        // PDF Modal Functions
-        
-        // PDF Modal Functions
-        function openPdfModal(pdfUrl, title) {
-        const modal = document.getElementById('pdfModal');
-        const pdfFrame = document.getElementById('pdfFrame');
-        const pdfTitle = document.getElementById('pdfTitle');
-        
-        // Use PDF.js viewer
-        pdfFrame.src = `https://mozilla.github.io/pdf.js/web/viewer.html?file=${encodeURIComponent(window.location.origin + '/' + pdfUrl)}`;
-        pdfTitle.textContent = title;
-        modal.style.display = 'flex';
-    }
-
-    function closePdfModal() {
-        const modal = document.getElementById('pdfModal');
-        const pdfFrame = document.getElementById('pdfFrame');
-                
-        modal.style.display = 'none';
-        pdfFrame.src = '';
-    }
 
             // Close modal on outside click
     window.onclick = function(event) {
